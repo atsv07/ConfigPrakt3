@@ -1,0 +1,23 @@
+[
+    {
+        "command": "load_const",
+        "register": 49,
+        "value": 839
+    },
+    {
+        "command": "read_mem",
+        "base": 47,
+        "dest": 1,
+        "offset": 698
+    },
+    {
+        "command": "write_mem",
+        "register": 3,
+        "address": 681
+    },
+    {
+        "command": "multiply",
+        "register": 28,
+        "address": 1014
+    }
+]
