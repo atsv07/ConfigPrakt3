@@ -1,0 +1,21 @@
+[
+    {"command": "load_const", "register": 1, "value": 10},
+    {"command": "load_const", "register": 2, "value": 20},
+    {"command": "load_const", "register": 3, "value": 30},
+    
+    {"command": "write_mem", "register": 1, "address": 100},
+    {"command": "write_mem", "register": 2, "address": 101},
+    {"command": "write_mem", "register": 3, "address": 102},
+
+    {"command": "load_const", "register": 4, "value": 100},
+    {"command": "load_const", "register": 5, "value": 200},
+
+    {"command": "read_mem", "base": 4, "dest": 6, "offset": 0},
+    {"command": "write_mem", "register": 6, "address": 200},
+
+    {"command": "read_mem", "base": 4, "dest": 7, "offset": 1},
+    {"command": "write_mem", "register": 7, "address": 201},
+
+    {"command": "read_mem", "base": 4, "dest": 8, "offset": 2},
+    {"command": "write_mem", "register": 8, "address": 202}
+]
