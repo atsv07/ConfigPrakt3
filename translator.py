@@ -87,12 +87,12 @@ class Translator:
     def assemble(self, result_path, test_mode=False):
         self.translate()
         self.to_bytes()
-        
+
         with open(result_path, "wb") as f:
             f.write(self.code)
-            
+
         if test_mode:
-            for entry in self.ir:
-                 parts = [f"{k}={entry[k]}" for k in "ABCD" if k in entry]
-                 print("(" + ", ".join(parts) + ")")
+            for i in range(0, len(self.code), 5):
+                print(", ".join(f"0x{b:02X}" for b in self.code[i:i + 5]))
+
         return len(self.ir)
